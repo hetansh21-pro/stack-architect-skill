@@ -7,10 +7,11 @@
 **Stop letting AI agents guess your tech stack.**  
 Turn any app idea or product plan into a **real-world architecture decision, Mermaid diagram, round-trip request flow, security checklist, and Day-1 build plan** — *before* a single line of code is written.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Works With](https://img.shields.io/badge/Works%20With-Antigravity%20%7C%20Claude%20Code%20%7C%20Cursor%20%7C%20Copilot-111827.svg)](#installation)
-[![Stack Layers](https://img.shields.io/badge/Stack%20Layers-13%20Full--Stack-059669.svg)](references/stack-matrix.md)
-[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-7c3aed.svg)](#contributing)
+[![License: MIT](https://img.shields.io/badge/License-MIT-1F1D1A.svg?style=flat-square)](LICENSE)
+[![Works With](https://img.shields.io/badge/Works%20With-Antigravity%20%7C%20Claude%20Code%20%7C%20Cursor%20%7C%20Copilot-C96442.svg?style=flat-square)](#installation)
+[![Stack Layers](https://img.shields.io/badge/Stack%20Layers-13%20Full--Stack-5C7C6B.svg?style=flat-square)](references/stack-matrix.md)
+[![Blueprints](https://img.shields.io/badge/Blueprints-6%20Production--Ready-4D6B82.svg?style=flat-square)](references/archetypes.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-8C7B65.svg?style=flat-square)](#contributing)
 
 </div>
 
@@ -130,7 +131,7 @@ Give me the architecture diagram, round-trip flow, and Day-1 build plan.
 ```text
 stack-architect-skill/
 ├── assets/
-│   └── banner.svg                          # Crisp dark-mode banner graphic
+│   └── banner.svg                          # Editorial illustrated banner (warm paper palette)
 ├── references/
 │   ├── stack-matrix.md                 # Full 13-layer tech decision matrix
 │   ├── archetypes.md                   # 6 real-world production blueprints

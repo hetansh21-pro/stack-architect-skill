@@ -1,110 +1,132 @@
 <svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
-      <path d="M 0 1 L 9 5 L 0 9 z" fill="#3B82F6"/>
-    </marker>
-    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
-      <path d="M 0 1 L 9 5 L 0 9 z" fill="#10B981"/>
-    </marker>
-    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
-      <path d="M 0 1 L 9 5 L 0 9 z" fill="#F59E0B"/>
-    </marker>
-  </defs>
+  <!-- Warm Editorial Paper Background (Claude-inspired) -->
+  <rect width="1280" height="640" fill="#F4EFE6"/>
 
-  <!-- Crisp Flat High-Contrast Obsidian Canvas -->
-  <rect width="1280" height="640" fill="#07090D"/>
+  <!-- Subtle Fine Paper Border -->
+  <rect x="28" y="28" width="1224" height="584" rx="20" fill="none" stroke="#D8CEBC" stroke-width="1.5"/>
 
-  <!-- Sharp Hairline Outer Frame -->
-  <rect x="24" y="24" width="1232" height="592" rx="18" fill="none" stroke="#2D3648" stroke-width="2"/>
-
-  <!-- Crisp Top-Left Accent Bar -->
-  <rect x="82" y="88" width="44" height="5" rx="2.5" fill="#3B82F6"/>
-  <rect x="132" y="88" width="24" height="5" rx="2.5" fill="#10B981"/>
-  <rect x="162" y="88" width="14" height="5" rx="2.5" fill="#F59E0B"/>
-
-  <!-- Pill -->
-  <rect x="82" y="114" width="276" height="32" rx="6" fill="#121826" stroke="#3B82F6" stroke-width="1.5"/>
-  <text x="220" y="135" text-anchor="middle" fill="#60A5FA" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="12" font-weight="800" letter-spacing="0.09em">OPEN-SOURCE AGENT SKILL</text>
-
-  <!-- Sharp Bold Typography -->
-  <text x="82" y="218" fill="#FFFFFF" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="60" font-weight="800" letter-spacing="-0.03em">stack-architect</text>
-  <text x="82" y="274" fill="#3B82F6" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.02em">Design Before You Code.</text>
-
-  <!-- High-Contrast Subtitle -->
-  <text x="82" y="330" fill="#E2E8F0" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="19" font-weight="500">Turn any app idea into the exact real-world tech stack,</text>
-  <text x="82" y="358" fill="#CBD5E1" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="19" font-weight="500">architecture diagram, scaling guide &amp; Day-1 roadmap.</text>
-
-  <!-- Sharp Solid Feature Chips -->
-  <g font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">
-    <rect x="82" y="402" width="132" height="36" rx="6" fill="#0F1D3A" stroke="#3B82F6" stroke-width="1.5"/>
-    <text x="148" y="425" text-anchor="middle" fill="#FFFFFF">13 Layers</text>
-
-    <rect x="226" y="402" width="146" height="36" rx="6" fill="#0B2A20" stroke="#10B981" stroke-width="1.5"/>
-    <text x="299" y="425" text-anchor="middle" fill="#FFFFFF">6 Blueprints</text>
-
-    <rect x="384" y="402" width="148" height="36" rx="6" fill="#2E210A" stroke="#F59E0B" stroke-width="1.5"/>
-    <text x="458" y="425" text-anchor="middle" fill="#FFFFFF">Zero Overkill</text>
+  <!-- Decorative Abstract Sunburst / Editorial Geometric Arcs (Top Right) -->
+  <g transform="translate(1060 120)">
+    <circle cx="0" cy="0" r="88" fill="#EAE0D0"/>
+    <path d="M-54 0 A54 54 0 0 1 54 0" fill="#C96442" opacity="0.9"/>
+    <g stroke="#C96442" stroke-width="2.5" stroke-linecap="round">
+      <line x1="0" y1="-68" x2="0" y2="-82"/>
+      <line x1="-48" y1="-48" x2="-58" y2="-58"/>
+      <line x1="48" y1="-48" x2="58" y2="-58"/>
+      <line x1="-68" y1="-22" x2="-80" y2="-28"/>
+      <line x1="68" y1="-22" x2="80" y2="-28"/>
+    </g>
   </g>
 
-  <!-- Footer -->
-  <text x="82" y="520" fill="#94A3B8" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="14" font-weight="600">Antigravity  •  Claude Code  •  Cursor  •  Copilot  •  Windsurf</text>
-  <text x="82" y="552" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="15.5" font-weight="700">github.com/hetansh21-pro/stack-architect-skill</text>
+  <!-- Subtle Botanical / Line Art Flourish (Bottom Left) -->
+  <g stroke="#B8AC96" stroke-width="1.8" fill="none" opacity="0.7">
+    <path d="M84 576 Q 112 530, 146 544 T 212 518"/>
+    <circle cx="146" cy="544" r="4" fill="#C96442" stroke="none"/>
+    <circle cx="212" cy="518" r="3.5" fill="#5C7C6B" stroke="none"/>
+  </g>
 
-  <!-- Right Sharp Architecture Panel -->
-  <rect x="684" y="96" width="520" height="448" rx="16" fill="#0E131D" stroke="#3F4B61" stroke-width="2"/>
+  <!-- Left Editorial Content -->
+  <!-- Eyebrow Tag -->
+  <rect x="82" y="92" width="248" height="32" rx="16" fill="#E8DFD0" stroke="#D0C4AF"/>
+  <circle cx="102" cy="108" r="4.5" fill="#C96442"/>
+  <text x="116" y="113" fill="#524A3F" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="0.08em">OPEN-SOURCE AGENT SKILL</text>
 
-  <!-- Panel Header -->
-  <rect x="685" y="97" width="518" height="52" rx="15" fill="#161D2B"/>
-  <rect x="685" y="134" width="518" height="15" fill="#161D2B"/>
-  <circle cx="716" cy="123" r="5" fill="#EF4444"/>
-  <circle cx="734" cy="123" r="5" fill="#F59E0B"/>
-  <circle cx="752" cy="123" r="5" fill="#10B981"/>
-  <text x="778" y="128" fill="#E2E8F0" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="600">architecture.mermaid</text>
-  <line x1="684" y1="149" x2="1204" y2="149" stroke="#2D3648" stroke-width="1.5"/>
+  <!-- Main Title (Warm Serif-Inspired Pairing) -->
+  <text x="82" y="206" fill="#1F1D1A" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="700" letter-spacing="-0.02em">stack-architect</text>
+  <text x="82" y="264" fill="#C96442" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-style="italic" font-weight="400">Think before you build.</text>
 
-  <!-- Crisp Directional Connectors -->
-  <path d="M 836 226 L 898 226" stroke="#3B82F6" stroke-width="3" marker-end="url(#arrB)"/>
-  <path d="M 1052 226 L 1094 226 C 1122 226, 1122 316, 1094 316 L 1052 316" stroke="#3B82F6" stroke-width="3" marker-end="url(#arrB)"/>
-  <path d="M 898 316 L 836 316" stroke="#10B981" stroke-width="3" marker-end="url(#arrG)"/>
-  <path d="M 975 352 L 975 404" stroke="#F59E0B" stroke-width="3" marker-end="url(#arrA)"/>
-  <path d="M 776 352 L 776 404" stroke="#10B981" stroke-width="3" marker-end="url(#arrG)"/>
+  <!-- Subtitle -->
+  <text x="82" y="324" fill="#4A443C" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="19" font-weight="500">Turn any app idea into the right real-world tech stack,</text>
+  <text x="82" y="352" fill="#4A443C" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="19" font-weight="500">illustrated flow diagram, scaling guide &amp; Day-1 roadmap.</text>
 
-  <!-- Sharp Solid Nodes -->
-  <!-- Frontend -->
-  <rect x="716" y="190" width="120" height="72" rx="10" fill="#171F2E" stroke="#64748B" stroke-width="1.8"/>
-  <text x="776" y="222" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="800">Frontend</text>
-  <text x="776" y="244" text-anchor="middle" fill="#CBD5E1" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">Next.js</text>
+  <!-- Tactile Editorial Pills -->
+  <g font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="13" font-weight="700">
+    <rect x="82" y="396" width="124" height="36" rx="18" fill="#1F1D1A"/>
+    <text x="144" y="419" text-anchor="middle" fill="#FBF8F3">13 Layers</text>
 
-  <!-- Nginx -->
-  <rect x="898" y="190" width="154" height="72" rx="10" fill="#171F2E" stroke="#64748B" stroke-width="1.8"/>
-  <text x="975" y="222" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="800">Proxy &amp; LB</text>
-  <text x="975" y="244" text-anchor="middle" fill="#60A5FA" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">Nginx • TLS</text>
+    <rect x="218" y="396" width="136" height="36" rx="18" fill="#E6EFEA" stroke="#5C7C6B" stroke-width="1.5"/>
+    <text x="286" y="419" text-anchor="middle" fill="#2E4A3B">6 Blueprints</text>
 
-  <!-- Backend -->
-  <rect x="898" y="280" width="154" height="72" rx="10" fill="#0F1D3A" stroke="#3B82F6" stroke-width="2.2"/>
-  <text x="975" y="312" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="800">Backend API</text>
-  <text x="975" y="334" text-anchor="middle" fill="#93C5FD" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">FastAPI / Node</text>
+    <rect x="366" y="396" width="138" height="36" rx="18" fill="#F5E5DD" stroke="#C96442" stroke-width="1.5"/>
+    <text x="435" y="419" text-anchor="middle" fill="#8C3E24">Zero Overkill</text>
+  </g>
 
-  <!-- Auth -->
-  <rect x="716" y="280" width="120" height="72" rx="10" fill="#171F2E" stroke="#10B981" stroke-width="1.8"/>
-  <text x="776" y="312" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="800">Auth ✓</text>
-  <text x="776" y="334" text-anchor="middle" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">JWT / OIDC</text>
+  <!-- Footer Line -->
+  <text x="82" y="510" fill="#6E6559" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="13.5" font-weight="600">Works with Antigravity  ·  Claude Code  ·  Cursor  ·  Copilot</text>
+  <text x="82" y="544" fill="#1F1D1A" font-family="JetBrains Mono, monospace" font-size="15" font-weight="600">github.com/hetansh21-pro/stack-architect-skill</text>
 
-  <!-- DB + Cache -->
-  <rect x="716" y="404" width="156" height="72" rx="10" fill="#0B2A20" stroke="#10B981" stroke-width="2.2"/>
-  <text x="794" y="436" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="800">DB + Cache</text>
-  <text x="794" y="458" text-anchor="middle" fill="#6EE7B7" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">Postgres • Redis</text>
+  <!-- Right Hand-Crafted Isometric / Layered Architecture Illustration -->
+  <g transform="translate(690 148)">
+    <!-- Soft Paper Illustration Card -->
+    <rect x="0" y="0" width="510" height="404" rx="22" fill="#FBF8F3" stroke="#D5CBB8" stroke-width="1.8"/>
 
-  <!-- Queue -->
-  <rect x="898" y="404" width="156" height="72" rx="10" fill="#2E210A" stroke="#F59E0B" stroke-width="2.2"/>
-  <text x="976" y="436" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="800">Async Queue</text>
-  <text x="976" y="458" text-anchor="middle" fill="#FDE68A" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">RabbitMQ / Kafka</text>
+    <!-- Fine connector curves (ink line art) -->
+    <path d="M138 112 C 185 112, 185 112, 224 112" stroke="#4D6B82" stroke-width="2.4" stroke-dasharray="5 5" fill="none"/>
+    <path d="M372 112 C 425 112, 425 212, 372 212" stroke="#C96442" stroke-width="2.4" fill="none"/>
+    <path d="M224 212 C 180 212, 180 212, 138 212" stroke="#5C7C6B" stroke-width="2.4" fill="none"/>
+    <path d="M298 250 L 298 292" stroke="#C96442" stroke-width="2.4" fill="none"/>
+    <path d="M88 250 L 88 292" stroke="#5C7C6B" stroke-width="2.4" fill="none"/>
 
-  <!-- Bottom Legend -->
-  <g font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700" fill="#E2E8F0">
-    <rect x="718" y="505" width="14" height="5" rx="2" fill="#3B82F6"/><text x="739" y="512">Request Out</text>
-    <rect x="836" y="505" width="14" height="5" rx="2" fill="#10B981"/><text x="857" y="512">Return ✓</text>
-    <rect x="936" y="505" width="14" height="5" rx="2" fill="#F59E0B"/><text x="957" y="512">Async Job</text>
-    <text x="1174" y="512" text-anchor="end" fill="#94A3B8" font-family="JetBrains Mono, monospace">MIT</text>
+    <!-- Small ink dots along arrows -->
+    <circle cx="224" cy="112" r="4.5" fill="#4D6B82"/>
+    <circle cx="372" cy="212" r="4.5" fill="#C96442"/>
+    <circle cx="138" cy="212" r="4.5" fill="#5C7C6B"/>
+    <circle cx="298" cy="292" r="4.5" fill="#C96442"/>
+    <circle cx="88" cy="292" r="4.5" fill="#5C7C6B"/>
+
+    <!-- Card 1: Frontend -->
+    <g transform="translate(32 76)">
+      <rect width="112" height="72" rx="14" fill="#EFE8DA" stroke="#1F1D1A" stroke-width="1.6"/>
+      <rect x="14" y="14" width="22" height="16" rx="3" fill="#4D6B82"/>
+      <line x1="44" y1="19" x2="94" y2="19" stroke="#B8AC96" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="44" y1="27" x2="78" y2="27" stroke="#CFC5B4" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="14" y="54" fill="#1F1D1A" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700">Frontend</text>
+    </g>
+
+    <!-- Card 2: Proxy -->
+    <g transform="translate(224 76)">
+      <rect width="148" height="72" rx="14" fill="#E8EEF2" stroke="#4D6B82" stroke-width="1.8"/>
+      <circle cx="24" cy="26" r="9" fill="#4D6B82"/>
+      <path d="M20 26h8M25 22l4 4-4 4" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="44" y="30" fill="#2E4557" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">Nginx · TLS</text>
+      <text x="16" y="55" fill="#1F1D1A" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700">Proxy &amp; Edge</text>
+    </g>
+
+    <!-- Card 3: Backend Hero -->
+    <g transform="translate(224 176)">
+      <rect width="148" height="74" rx="14" fill="#1F1D1A"/>
+      <rect x="14" y="14" width="18" height="18" rx="4" fill="#C96442"/>
+      <text x="42" y="28" fill="#E8DFD0" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600">API BRAIN</text>
+      <text x="14" y="55" fill="#FBF8F3" font-family="Georgia, serif" font-size="17" font-weight="700">Backend</text>
+    </g>
+
+    <!-- Card 4: Auth -->
+    <g transform="translate(32 176)">
+      <rect width="112" height="74" rx="14" fill="#E6EFEA" stroke="#5C7C6B" stroke-width="1.8"/>
+      <circle cx="24" cy="26" r="8" fill="#5C7C6B"/>
+      <path d="M20.5 26l2.5 2.5 5-5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="14" y="55" fill="#1F1D1A" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700">Auth ✓</text>
+    </g>
+
+    <!-- Card 5: Database + Cache (stacked discs) -->
+    <g transform="translate(32 292)">
+      <rect width="150" height="76" rx="14" fill="#EFE8DA" stroke="#1F1D1A" stroke-width="1.6"/>
+      <ellipse cx="28" cy="22" rx="11" ry="4.5" fill="#5C7C6B"/>
+      <path d="M17 22v10c0 2.5 4.9 4.5 11 4.5s11-2 11-4.5V22" stroke="#5C7C6B" stroke-width="2" fill="none"/>
+      <text x="48" y="30" fill="#524A3F" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="600">SQL · RAM</text>
+      <text x="16" y="58" fill="#1F1D1A" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700">DB &amp; Cache</text>
+    </g>
+
+    <!-- Card 6: Queue -->
+    <g transform="translate(224 292)">
+      <rect width="150" height="76" rx="14" fill="#F5E5DD" stroke="#C96442" stroke-width="1.8"/>
+      <rect x="16" y="18" width="12" height="12" rx="3" fill="#C96442"/>
+      <rect x="33" y="18" width="12" height="12" rx="3" fill="#C96442" opacity="0.65"/>
+      <rect x="50" y="18" width="12" height="12" rx="3" fill="#C96442" opacity="0.35"/>
+      <text x="16" y="58" fill="#1F1D1A" font-family="Plus Jakarta Sans, sans-serif" font-size="13.5" font-weight="700">Async Queue</text>
+    </g>
+
+    <!-- Small Legend -->
+    <text x="478" y="388" text-anchor="end" fill="#8C8273" font-family="Georgia, serif" font-style="italic" font-size="12">fig. 01 — pragmatic stack flow</text>
   </g>
 </svg>
