@@ -1,6 +1,6 @@
-<div align="center">
+![stack-architect-skill banner](assets/banner.png)
 
-![stack-architect-skill banner](assets/banner-editorial.svg)
+<div align="center">
 
 # stack-architect-skill
 
@@ -122,7 +122,7 @@ and Day-1 roadmap.
 
 ```text
 stack-architect-skill/
-├── assets/banner-editorial.svg
+├── assets/banner.png
 ├── references/
 │   ├── stack-matrix.md
 │   ├── archetypes.md
