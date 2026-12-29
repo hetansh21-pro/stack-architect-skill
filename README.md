@@ -1,6 +1,6 @@
 <div align="center">
 
-![stack-architect-skill banner](assets/linkedin-banner.svg)
+![stack-architect-skill banner](assets/banner.svg)
 
 # 🏗️ stack-architect-skill
 
@@ -130,7 +130,7 @@ Give me the architecture diagram, round-trip flow, and Day-1 build plan.
 ```text
 stack-architect-skill/
 ├── assets/
-│   └── linkedin-banner.svg             # Crisp shareable banner graphic
+│   └── banner.svg                          # Crisp dark-mode banner graphic
 ├── references/
 │   ├── stack-matrix.md                 # Full 13-layer tech decision matrix
 │   ├── archetypes.md                   # 6 real-world production blueprints
