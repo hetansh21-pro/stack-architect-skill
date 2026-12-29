@@ -33,11 +33,12 @@ Turn any app idea or product plan into a **real-world architecture decision, Mer
 
 | Resource | What It Gives You |
 |---|---|
-| **[`SKILL.md`](SKILL.md)** | Core 6-step AI agent skill (Scenario → Stack → Diagram → Flow → Security → Roadmap) |
+| **[`SKILL.md`](SKILL.md)** | Core 7-step AI agent skill (Scenario → Stack → Diagram → Flow → Security → Roadmap → Build Prompts) |
 | **[`references/stack-matrix.md`](references/stack-matrix.md)** | Full 13-layer comparison matrix — when to pick vs avoid each tech |
 | **[`references/archetypes.md`](references/archetypes.md)** | 6 proven production blueprints (MVP, E-Commerce, AI/RAG, Banking, Real-Time, Static) |
 | **[`references/scaling-playbook.md`](references/scaling-playbook.md)** | Stage-by-stage guide (`0 → 1K → 10K → 100K → 1M+`) + bottleneck diagnostic table |
 | **[`references/security-checklist.md`](references/security-checklist.md)** | Production launch checklist (Auth, Rate Limits, SQL Safety, Backups, 4 Golden Signals) |
+| **[`templates/build-prompts-guide.md`](templates/build-prompts-guide.md)** | **NEW:** 4 copy-paste build prompt patterns to turn any plan into clean code |
 | **[`templates/architecture-doc-template.md`](templates/architecture-doc-template.md)** | Copy-paste **Architecture Decision Record (ADR)** template for any team repo |
 | **[`templates/docker-compose.starter.yml`](templates/docker-compose.starter.yml)** | 1-command local backend starter (**PostgreSQL 16 + Redis 7 + RabbitMQ + UI**) |
 | **[`examples/sample-analysis.md`](examples/sample-analysis.md)** | Worked Example #1: **Food Delivery App (`50K users`)** |
@@ -138,6 +139,7 @@ stack-architect-skill/
 │   ├── scaling-playbook.md             # 0 → 1M+ users upgrade guide
 │   └── security-checklist.md           # Launch security & reliability checklist
 ├── templates/
+│   ├── build-prompts-guide.md          # 4 ready-to-copy AI build prompt patterns
 │   ├── architecture-doc-template.md    # Reusable ADR template
 │   └── docker-compose.starter.yml      # Local Postgres + Redis + RabbitMQ
 ├── examples/

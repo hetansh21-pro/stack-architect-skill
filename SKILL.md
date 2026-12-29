@@ -103,6 +103,19 @@ Finish with a crisp, practical **4-phase execution plan** the user (or coding ag
 
 ---
 
+## Step 7: Tailored Copy-Paste Build Prompts
+
+After the roadmap, ALWAYS generate **4 ready-to-copy AI coding prompts** customized specifically to the user's exact app, stack, and domain (never generic placeholders!). See [`templates/build-prompts-guide.md`](templates/build-prompts-guide.md):
+
+1. **Prompt 1 — Project Scaffold & Local Infra:** Exact monorepo/folder structure, `docker-compose.yml`, `.env.example`, and linting/formatting.
+2. **Prompt 2 — Core Backend Slice:** Chosen framework, DB schema + indexes, auth middleware, validation, and atomic transactions for the #1 feature.
+3. **Prompt 3 — Frontend UI & API Integration:** Chosen frontend framework, key screens, auth state, loading/error states, and API client.
+4. **Prompt 4 — Hardening, Security & CI/CD:** Rate limits, Redis/Queue workers (only if selected), Dockerfile, GitHub Actions CI, and core tests.
+
+Each prompt must be **self-contained and paste-ready** so the user can immediately hand it to Antigravity, Claude Code, Cursor, or Copilot to build cleanly step-by-step.
+
+---
+
 ## Output Format Checklist
 
 Every response using this skill should contain:
@@ -113,3 +126,4 @@ Every response using this skill should contain:
 - [ ] **Critical Round-Trip Request Flow** (with direction & latency)
 - [ ] **Security & Reliability Guardrails**
 - [ ] **Day-1 Build Roadmap** (ready to start coding)
+- [ ] **4 Tailored Copy-Paste Build Prompts** (customized for their exact app & stack)
