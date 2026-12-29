@@ -1,9 +1,11 @@
 <div align="center">
 
+![stack-architect-skill banner](assets/linkedin-banner.svg)
+
 # 🏗️ stack-architect-skill
 
 **Stop letting AI agents guess your tech stack.**  
-Turn any app idea or product plan into a **real-world architecture decision, Mermaid diagram, round-trip request flow, and Day-1 build plan** — *before* a single line of code is written.
+Turn any app idea or product plan into a **real-world architecture decision, Mermaid diagram, round-trip request flow, security checklist, and Day-1 build plan** — *before* a single line of code is written.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Works With](https://img.shields.io/badge/Works%20With-Antigravity%20%7C%20Claude%20Code%20%7C%20Cursor%20%7C%20Copilot-111827.svg)](#installation)
@@ -22,22 +24,40 @@ Turn any app idea or product plan into a **real-world architecture decision, Mer
 | Adds Kubernetes & Kafka to a 100-user MVP | **Explicitly tells you what to SKIP** — and *when* to add it later |
 | No clarity on how data moves between layers | **Mermaid diagram + full round-trip request flow** with latency estimates |
 | Weak defaults (missing auth, rate limits, ACID) | **Built-in security & scaling guardrails** (JWT, idempotency, TTL, indexes) |
-| Messy ad-hoc folders and guesswork | **4-phase Day-1 build roadmap** ready to execute immediately |
+| Messy ad-hoc folders and guesswork | **4-phase Day-1 build roadmap** + ready-to-run `docker-compose` starter |
 
 ---
 
-## ✨ Key Advantages
+## 🧰 Everything Included in This Repo
 
-- **Zero Over-Engineering** — Matches the stack to your *actual* Day-1 scale so you don't burn money or weeks on infrastructure you don't need yet.
-- **Full 13-Layer Coverage** — Decisions across Frontend, CDN, Reverse Proxy, Backend API, Auth, Database, Cache, Queue, Containers, Orchestration, Cloud, CI/CD, and Monitoring.
-- **Explains *Why*, Not Just *What*** — Every chosen layer includes one clear sentence explaining why it sits in between adjacent services.
-- **True Round-Trip Flow Thinking** — Traces requests going **out**, verifications/DB reads **returning**, heavy jobs going **async**, and final responses coming back to the user.
-- **6 Proven Production Blueprints** — Pre-calibrated archetypes from solo SaaS MVPs to mission-critical banking systems.
-- **Works With Every AI Coding Agent** — Pure Markdown (`SKILL.md`), zero dependencies, zero API keys, instant drop-in install.
+| Resource | What It Gives You |
+|---|---|
+| **[`SKILL.md`](SKILL.md)** | Core 6-step AI agent skill (Scenario → Stack → Diagram → Flow → Security → Roadmap) |
+| **[`references/stack-matrix.md`](references/stack-matrix.md)** | Full 13-layer comparison matrix — when to pick vs avoid each tech |
+| **[`references/archetypes.md`](references/archetypes.md)** | 6 proven production blueprints (MVP, E-Commerce, AI/RAG, Banking, Real-Time, Static) |
+| **[`references/scaling-playbook.md`](references/scaling-playbook.md)** | Stage-by-stage guide (`0 → 1K → 10K → 100K → 1M+`) + bottleneck diagnostic table |
+| **[`references/security-checklist.md`](references/security-checklist.md)** | Production launch checklist (Auth, Rate Limits, SQL Safety, Backups, 4 Golden Signals) |
+| **[`templates/architecture-doc-template.md`](templates/architecture-doc-template.md)** | Copy-paste **Architecture Decision Record (ADR)** template for any team repo |
+| **[`templates/docker-compose.starter.yml`](templates/docker-compose.starter.yml)** | 1-command local backend starter (**PostgreSQL 16 + Redis 7 + RabbitMQ + UI**) |
+| **[`examples/sample-analysis.md`](examples/sample-analysis.md)** | Worked Example #1: **Food Delivery App (`50K users`)** |
+| **[`examples/ai-rag-api.md`](examples/ai-rag-api.md)** | Worked Example #2: **AI PDF Chat / RAG API (`10K users`)** |
 
 ---
 
-## 🧠 Example Output Preview
+## 📈 Scaling Playbook Preview
+
+| Stage | Scale | Upgrade Only When Needed |
+|---|---|---|
+| **Stage 1: MVP** | `0 – 1K users` | 1 App Container + PostgreSQL + CDN + GitHub Actions |
+| **Stage 2: Traction** | `1K – 10K users` | Add **Nginx Proxy** + **Docker** + daily automated DB backups |
+| **Stage 3: Growth** | `10K – 100K users` | Add **Redis** cache + **RabbitMQ** async queue + DB read replica |
+| **Stage 4: Scale** | `100K – 1M+ users` | Add **Kafka** + **Kubernetes** + **Prometheus & Grafana** alerts |
+
+👉 Full diagnostic table: **[`references/scaling-playbook.md`](references/scaling-playbook.md)**
+
+---
+
+## 🧠 Example Architecture Preview
 
 When you ask: *"I want to build a food delivery app for 50K users and 500 restaurants."*
 
@@ -54,34 +74,15 @@ flowchart LR
   API --> Mon["Prometheus + Grafana"]
 ```
 
-👉 See the complete worked analysis: **[`examples/sample-analysis.md`](examples/sample-analysis.md)**
-
 ---
 
-## 📦 6 Built-In Real-World Blueprints
-
-| Archetype | Scale | Core Stack |
-|---|---|---|
-| **Startup MVP / SaaS** | `0 – 10K users` | Next.js • Nginx • Express/FastAPI • JWT • PostgreSQL • Docker |
-| **High-Traffic E-Commerce** | `50K – 1M+ users` | Next.js • Nginx LB • Spring Boot • Redis • PostgreSQL • RabbitMQ |
-| **AI / ML & RAG API** | `Data-intensive` | React Streaming • Nginx • FastAPI • Redis • `pgvector` • Queue |
-| **Enterprise Banking & Fintech** | `Mission-critical` | React • Nginx mTLS • OAuth/OIDC • Spring Boot • Oracle • Kafka |
-| **Real-Time Analytics & Events** | `100K+ events/sec` | WebSockets • Express • Kafka • Redis Counters • K8s • Grafana |
-| **Portfolio, Blog & Marketing** | `Static / Edge` | HTML/CSS/JS or Next.js SSG • Global CDN • GitHub Actions |
-
----
-
-## ⚡ Installation
-
-Clone the repository once:
+## ⚡ Quick Start & Installation
 
 ```bash
 git clone https://github.com/hetansh21-pro/stack-architect-skill.git
 ```
 
-Then install into your favorite AI coding tool:
-
-### Antigravity / Claude Code (Agent Skills)
+### 1. Antigravity / Claude Code (Agent Skills)
 ```bash
 # Workspace-local skill
 mkdir -p .agent/skills
@@ -91,11 +92,17 @@ cp -r stack-architect-skill .agent/skills/stack-architect
 cp -r stack-architect-skill ~/.gemini/antigravity/skills/stack-architect
 ```
 
-### Cursor / Windsurf / GitHub Copilot / Any AI IDE
-Copy the contents of [`SKILL.md`](SKILL.md) (and optionally `references/`) into your rules file:
+### 2. Cursor / Windsurf / GitHub Copilot
+Copy [`SKILL.md`](SKILL.md) (and `references/`) into your IDE rules file:
 - **Cursor:** `.cursor/rules/stack-architect.mdc`
 - **GitHub Copilot:** `.github/copilot-instructions.md`
 - **Windsurf:** `.windsurfrules`
+
+### 3. Boot Local Backend Infra in 1 Command
+```bash
+docker compose -f stack-architect-skill/templates/docker-compose.starter.yml up -d
+```
+Starts **PostgreSQL 16** (`:5432`), **Redis 7** (`:6379`), and **RabbitMQ** (`:5672` + Management UI `:15672`).
 
 ---
 
@@ -122,13 +129,21 @@ Give me the architecture diagram, round-trip flow, and Day-1 build plan.
 
 ```text
 stack-architect-skill/
-├── SKILL.md                      # Main 6-step agent skill instructions
+├── assets/
+│   └── linkedin-banner.svg             # Crisp shareable banner graphic
 ├── references/
-│   ├── stack-matrix.md           # Full 13-layer tech decision matrix
-│   └── archetypes.md             # 6 real-world production blueprints
+│   ├── stack-matrix.md                 # Full 13-layer tech decision matrix
+│   ├── archetypes.md                   # 6 real-world production blueprints
+│   ├── scaling-playbook.md             # 0 → 1M+ users upgrade guide
+│   └── security-checklist.md           # Launch security & reliability checklist
+├── templates/
+│   ├── architecture-doc-template.md    # Reusable ADR template
+│   └── docker-compose.starter.yml      # Local Postgres + Redis + RabbitMQ
 ├── examples/
-│   └── sample-analysis.md        # Worked example: 50K-user food delivery app
-├── LICENSE                       # MIT License
+│   ├── sample-analysis.md              # Food delivery app (50K users)
+│   └── ai-rag-api.md                   # AI PDF Chat / RAG API (10K users)
+├── SKILL.md                            # Core 6-step agent skill instructions
+├── LICENSE                             # MIT License
 └── README.md
 ```
 
@@ -136,15 +151,13 @@ stack-architect-skill/
 
 ## 🤝 Contributing
 
-Contributions are welcome! Feel free to open an issue or PR to add new architecture archetypes, worked examples, or decision matrix updates.
+Contributions are welcome! Open an issue or PR to add new architecture archetypes, worked examples, language templates, or decision matrix improvements.
 
 ## 📄 License
 
 Distributed under the **MIT License** — see [`LICENSE`](LICENSE) for details.  
 Built by [@hetansh21-pro](https://github.com/hetansh21-pro).
 
----
-
 <div align="center">
-  <sub>If this skill saves you from over-engineering your next app, consider giving the repo a ⭐!</sub>
+  <sub>If this repo helps you design better apps without over-engineering, please consider giving it a ⭐!</sub>
 </div>

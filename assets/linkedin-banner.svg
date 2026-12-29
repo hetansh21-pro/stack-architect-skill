@@ -1,0 +1,101 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+    <filter id="heroShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+  </defs>
+
+  <!-- Soft Brushed Silver Background -->
+  <rect width="1200" height="675" fill="#ECEFF3"/>
+
+  <!-- Subtle architectural grid lines -->
+  <g stroke="#DCE1E8" stroke-width="1" opacity="0.65">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="120" y1="0" x2="120" y2="675"/>
+    <line x1="1080" y1="0" x2="1080" y2="675"/>
+  </g>
+
+  <!-- Top Pill Badge -->
+  <rect x="470" y="54" width="260" height="34" rx="17" fill="#E0E4EB" stroke="#CBD2DC"/>
+  <text x="600" y="76" text-anchor="middle" fill="#334155" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="0.06em">OPEN-SOURCE AI AGENT SKILL</text>
+
+  <!-- Main Headline -->
+  <text x="600" y="138" text-anchor="middle" fill="#111827" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.025em">Stop Letting AI Guess Your Tech Stack.</text>
+  <text x="600" y="176" text-anchor="middle" fill="#475569" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="20" font-weight="500">Analyze real-world scale first — pick the exact right architecture before coding starts.</text>
+
+  <!-- Connecting Flow Arrows -->
+  <path d="M 332 365 C 378 365, 385 365, 424 365" stroke="#2563EB" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+  <path d="M 762 332 C 810 332, 818 268, 862 268" stroke="#059669" stroke-width="3" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+  <path d="M 762 365 C 810 365, 818 365, 862 365" stroke="#D97706" stroke-width="3" stroke-linecap="round" marker-end="url(#arrowAmber)"/>
+  <path d="M 762 398 C 810 398, 818 462, 862 462" stroke="#2563EB" stroke-width="3" stroke-linecap="round" marker-end="url(#arrowBlue)"/>
+
+  <!-- Left Card: Your App Idea -->
+  <g filter="url(#cardShadow)">
+    <rect x="86" y="275" width="246" height="180" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+  <rect x="114" y="303" width="46" height="46" rx="12" fill="#E8EDF5" stroke="#CBD5E1"/>
+  <path d="M137 316a9 9 0 0 0-5.5 16.1V336h11v-3.9A9 9 0 0 0 137 316z" stroke="#1E293B" stroke-width="2" fill="none"/>
+  <line x1="133" y1="340" x2="141" y2="340" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+  <text x="114" y="378" fill="#111827" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="21" font-weight="800">Your App Idea</text>
+  <text x="114" y="405" fill="#475569" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="14" font-weight="500">Users • Traffic • Budget</text>
+  <text x="114" y="427" fill="#64748B" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="13" font-weight="500">Security • Team Size • AI/Jobs</text>
+
+  <!-- Center Hero Card: stack-architect-skill -->
+  <g filter="url(#heroShadow)">
+    <rect x="434" y="255" width="328" height="220" rx="22" fill="#151921" stroke="#334155" stroke-width="1.5"/>
+  </g>
+  <rect x="466" y="286" width="52" height="52" rx="14" fill="#2563EB"/>
+  <rect x="480" y="300" width="24" height="24" rx="5" stroke="#FFFFFF" stroke-width="2.5" fill="none"/>
+  <circle cx="492" cy="312" r="3" fill="#FFFFFF"/>
+  <text x="466" y="372" fill="#FFFFFF" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.02em">stack-architect-skill</text>
+  <text x="466" y="401" fill="#94A3B8" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="14.5" font-weight="500">Real-World System Design Engine</text>
+  <rect x="466" y="424" width="110" height="26" rx="6" fill="#232B38"/>
+  <text x="521" y="441" text-anchor="middle" fill="#60A5FA" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">13 Layers</text>
+  <rect x="586" y="424" width="136" height="26" rx="6" fill="#232B38"/>
+  <text x="654" y="441" text-anchor="middle" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">6 Blueprints</text>
+
+  <!-- Right Stacked Output Cards -->
+  <!-- Card 1 -->
+  <g filter="url(#cardShadow)">
+    <rect x="872" y="230" width="244" height="74" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+  <circle cx="904" cy="267" r="14" fill="#DCFCE7"/>
+  <path d="M898 267l4 4 8-8" stroke="#059669" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="930" y="263" fill="#111827" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="16" font-weight="700">Right Tech Stack</text>
+  <text x="930" y="283" fill="#64748B" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="12.5" font-weight="500">FE • API • Auth • DB • Cache</text>
+
+  <!-- Card 2 -->
+  <g filter="url(#cardShadow)">
+    <rect x="872" y="328" width="244" height="74" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+  <circle cx="904" cy="365" r="14" fill="#FEF3C7"/>
+  <text x="904" y="370" text-anchor="middle" fill="#D97706" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="800">!</text>
+  <text x="930" y="361" fill="#111827" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="16" font-weight="700">What to Skip</text>
+  <text x="930" y="381" fill="#64748B" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="12.5" font-weight="500">No K8s / Kafka Overkill</text>
+
+  <!-- Card 3 -->
+  <g filter="url(#cardShadow)">
+    <rect x="872" y="426" width="244" height="74" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+  <circle cx="904" cy="463" r="14" fill="#DBEAFE"/>
+  <path d="M897 463h14M905 457l6 6-6 6" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="930" y="459" fill="#111827" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="16" font-weight="700">Diagram &amp; Roadmap</text>
+  <text x="930" y="479" fill="#64748B" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="12.5" font-weight="500">Round-Trip Flow + Day-1 Plan</text>
+
+  <!-- Footer -->
+  <text x="600" y="592" text-anchor="middle" fill="#334155" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="16" font-weight="600">Works with Antigravity • Claude Code • Cursor • GitHub Copilot • Windsurf</text>
+  <text x="600" y="624" text-anchor="middle" fill="#2563EB" font-family="JetBrains Mono, monospace" font-size="15.5" font-weight="600">github.com/hetansh21-pro/stack-architect-skill</text>
+</svg>
